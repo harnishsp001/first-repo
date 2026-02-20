@@ -80,7 +80,9 @@ function Project() {
             </div>
             <div className="footer">
                 <div className='f1'>
-                    <div className='y1'></div>
+                    <div className='y1'>$ 1499
+                    
+                    </div>
                     <div className='f11'>
                         <img src={img1} alt="" srcset="" className='img1' />
                     </div>
@@ -91,7 +93,8 @@ function Project() {
                     </div>
                 </div>
                 <div className='f1'>
-                     <div className='y1'></div>
+                     <div className='y1'>$ 12900</div>
+                     
                     <div className='f11'>
                         <img src={img2} alt="" srcset="" className='img1' />
                     </div>
@@ -101,7 +104,7 @@ function Project() {
                     </div>
                 </div>
                 <div className='f1'>
-                    <div className='y1'></div>
+                    <div className='y1'>$ 49900</div>
                     <div className='f11'>
                         
                         <img src={img3} alt="" srcset="" className='img1' />
@@ -112,7 +115,7 @@ function Project() {
                     </div>
                 </div>
                 <div className='f1'>
-                    <div className='y1'></div>
+                    <div className='y1'>$ 5449</div>
                     <div className='f11'>
                         <img src={img4} alt="" srcset="" className='img1' />
                     </div>

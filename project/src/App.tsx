@@ -1,14 +1,9 @@
-
-import './App.css'
-import New from './components/new'
+import Second from "./components/pro1"
 
 function App() {
-  
-
   return (
     <>
-      
-      <New/>
+    <Second/>
     </>
   )
 }
